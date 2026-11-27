@@ -19,6 +19,7 @@
 | --- | --- | --- | --- |
 | [**자비서 (JARVISEO)**](https://github.com/Mook-Industries/JARVISEO) | 안경에 카메라를 단 착용형 AI 비서. "자비서, 저거 뭐야?" 하면 본 장면을 음성으로 답함 ([팀 소개](https://github.com/Mook-Industries) · [발표 영상](https://youtu.be/3HMGT7gajqM)) | 호출어 직접 학습 · STT/TTS · 끼어들기 · 기억 검색(RAG) · AWS 배포 | 2026.09 ~ 11 |
 | [**선행퀘스트 (Good Deed Quest)**](https://github.com/QuestismTeam/GoodDeedQuest) | 작은 선행을 퀘스트로. AI 추천 · 사진 인증 · 숏폼 영상 공익 플랫폼 앱 ([팀 소개](https://github.com/QuestismTeam) · [발표 영상](https://youtu.be/8RYjzFgwSRk)) | LangGraph AI 숏폼 생성 파이프라인 · 배지 · 마이 페이지 | 2026.06 ~ 08 |
+| [**Chzzk 멀티뷰 Hub**](https://github.com/Moontaehyeon01/chzzk-multiview-hub) | 치지직 스트리머 팔로우 대시보드 + 라이브 최대 6개 동시 시청 웹 앱 (개인 프로젝트) | 기획 · UI 설계 · 프론트엔드 · Express 프록시 · hls.js 멀티 재생 | 2026.05 |
 | [**AI 실시간 통역 & 회의 어시스턴트**](https://github.com/201930425/If_Project) | 실시간 통역 + 회의 뒤 화자 분리 · 요약 웹 앱 | 초기 구조 · 실시간 음성 스트리밍 · Socket.IO 연동 · TTS(이후 제거) | 2025.10 ~ 12 |
 
 ### 자비서에서 낸 숫자
@@ -59,3 +60,5 @@
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js_·_Express-339933?style=flat-square&logo=nodedotjs&logoColor=white)
